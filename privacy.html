@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EchoMemo — Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; max-width: 720px;
+         margin: 0 auto; padding: 24px 20px 64px; line-height: 1.65; font-size: 18px;
+         background: #fdf8f0; color: #2b2620; }
+  @media (prefers-color-scheme: dark) { body { background: #1e1a16; color: #f0e9df; } a { color: #f2b544; } }
+  h1 { font-size: 1.7em; } h2 { font-size: 1.25em; margin-top: 1.6em; }
+  a { color: #a05a00; }
+  footer { margin-top: 48px; font-size: 0.85em; opacity: 0.75; }
+</style>
+</head>
+<body>
+<h1>EchoMemo Privacy Policy</h1>
+<p><strong>Effective date:</strong> 5 December 2026 · Contact:
+<a href="mailto:mixmckagan@hotmail.com">mixmckagan@hotmail.com</a></p>
+
+<h2>1. Our promise</h2>
+<p>EchoMemo is built local-first. Your voice recordings, diary entries, extracted memories and
+weekly reviews are stored <strong>only on your device</strong> (app sandbox). We do not run user
+accounts, we do not build user profiles, and we do not sell or share personal data.</p>
+
+<h2>2. What leaves your device, and why</h2>
+<ul>
+  <li><strong>AI replies & weekly reviews.</strong> When you finish a recording or request a
+  weekly review, the audio (or short text summaries) is sent over HTTPS to our proxy server,
+  which forwards it to Google Gemini to generate the reply. The proxy is stateless: it does not
+  store your audio, transcripts or replies after the response is returned. Google processes the
+  request under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
+  <li><strong>Anti-abuse counters.</strong> To enforce the free quota and fair-use limits, the
+  server stores only a one-way SHA-256 hash of an anonymous per-install identifier, the date,
+  and request counts. No names, no audio, no diary content, no plain identifiers.</li>
+  <li><strong>Subscriptions.</strong> Purchases are processed by Apple and
+  <a href="https://www.revenuecat.com/privacy">RevenueCat</a>. We receive only your subscription
+  status (active/expired) linked to an anonymous app user id — never your payment details.</li>
+</ul>
+
+<h2>3. What we never collect</h2>
+<ul>
+  <li>No account, name, email or phone number is required to use the app.</li>
+  <li>No advertising identifiers, no third-party analytics or tracking SDKs.</li>
+  <li>No location, contacts, photos or health data.</li>
+  <li>The microphone is used only while you are recording, with your permission.</li>
+</ul>
+
+<h2>4. Data retention & deletion</h2>
+<p>All diary data lives on your device: deleting an entry in the app deletes its audio and
+related memories immediately; deleting the app removes everything. Server-side usage counters
+contain only hashed anonymous ids and expire in relevance naturally; you may email us to ask
+about them. Subscription records are retained by Apple/RevenueCat under their own policies.</p>
+
+<h2>5. Children</h2>
+<p>EchoMemo is designed for older adults and is not directed at children under 13.</p>
+
+<h2>6. Changes & contact</h2>
+<p>If this policy changes we will update this page and the effective date. Questions or requests:
+<a href="mailto:mixmckagan@hotmail.com">mixmckagan@hotmail.com</a>.</p>
+
+<p><a href="./">← Support home</a> · <a href="terms">Terms of Use</a></p>
+<footer>© 2026 EchoMemo.</footer>
+</body>
+</html>
